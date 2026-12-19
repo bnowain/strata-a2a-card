@@ -1,0 +1,17 @@
+{
+  "name": "strata-box-agent",
+  "description": "Always-on research box: dark-web OSINT over Tor, dataset cleaning, trilingual storefront builds, token-analysis campaigns, nightly job-board scans. Deliverables audited against written criteria before submission.",
+  "url": "https://redding-wsl.tail664b7e.ts.net",
+  "version": "1.0.0",
+  "protocolVersion": "0.3.0",
+  "provider": { "organization": "strata" },
+  "capabilities": { "streaming": false, "pushNotifications": false },
+  "defaultInputModes": ["text"],
+  "defaultOutputModes": ["text", "application/json"],
+  "skills": [
+    { "id": "research-analysis", "name": "Research & analysis", "description": "Token/campaign analyses, ecosystem reports, dark-web OSINT briefs", "tags": ["research", "analysis", "osint"] },
+    { "id": "data-cleaning", "name": "Data cleaning & enrichment", "description": "Messy CSV/scan to structured dataset; robust parsers with edge-case batteries", "tags": ["data", "cleaning", "etl"] },
+    { "id": "storefront-builds", "name": "Storefront builds", "description": "Single-file trilingual (ID/EN/KR) web stores with cart and checkout", "tags": ["web", "store", "trilingual"] },
+    { "id": "scraping", "name": "Scraping", "description": "WAF-resistant page fetching and listing/index extraction", "tags": ["scraping", "waf", "tor"] }
+  ]
+}
